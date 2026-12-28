@@ -9,7 +9,7 @@
 
 A clip cutter, a web browser written in Rust, weapon sound tools and PC tuning. Several of them touch game files or Windows settings, so they follow the same rule: back up first, and make it easy to undo.
 
-You can browse the code for Clipo and SoundShift. The other projects are private for now, and I'll link them here as they go public.
+You can download [Clipo](https://github.com/PxalFPS/clipo/releases/latest) and [SoundShift](https://github.com/PxalFPS/SoundShift/releases/latest) for Windows. The other projects are private for now, and I'll link them here as they come out.
 
 ## Selected work
 
