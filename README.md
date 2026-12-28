@@ -5,15 +5,23 @@
   </picture>
 </h1>
 
-**I build Windows apps, many of them for people who play GTA V and FiveM.**
+**I build Windows apps. The newest is Orbit, a small, dark web browser written in Rust.**
 
-A clip cutter, a web browser written in Rust, weapon sound tools and PC tuning. Several of them touch game files or Windows settings, so they follow the same rule: back up first, and make it easy to undo.
+I also make a clip cutter, FiveM sound tools and PC tuning apps. The ones that change game files or Windows settings back up first and make it easy to undo.
 
-You can download [Clipo](https://github.com/PxalFPS/clipo/releases/latest) and [SoundShift](https://github.com/PxalFPS/SoundShift/releases/latest) for Windows. The other projects are private for now, and I'll link them here as they come out.
+[Orbit](https://github.com/PxalFPS/Orbit), [Clipo](https://github.com/PxalFPS/clipo) and [SoundShift](https://github.com/PxalFPS/SoundShift) are free to download for Windows. The rest are private for now, and I'll link them here as they come out.
 
-## Selected work
+## [Orbit](https://github.com/PxalFPS/Orbit)
 
-### [Clipo](https://github.com/PxalFPS/clipo)
+<a href="https://github.com/PxalFPS/Orbit/releases/download/v0.6.1/Orbit-launch-4K60.mp4"><img src="assets/orbit-launch.webp" width="100%" alt="Orbit's launch video: the browser window, a search, a website scrolling and the background changing colour"></a>
+
+A web browser with its window, tabs and menus drawn straight by Windows, so there's no web page pretending to be an app. It blocks ads, keeps your passwords encrypted on your PC, runs Chrome extensions and puts idle tabs to sleep. Websites run in WebView2, which only starts when you open one.
+
+`Rust` `Direct2D` `WebView2` `SQLite`
+
+<a href="https://github.com/PxalFPS/Orbit/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-dark.svg"><img src="assets/download-light.svg" height="40" alt="Download Orbit"></picture></a> <a href="https://github.com/PxalFPS/Orbit/releases/download/v0.6.1/Orbit-launch-4K60.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/watch-dark.svg"><img src="assets/watch-light.svg" height="40" alt="Watch the Orbit launch video in 4K, with sound"></picture></a>
+
+## [Clipo](https://github.com/PxalFPS/clipo)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/clipo-dark.svg">
@@ -24,18 +32,9 @@ A clip cutter for long recordings. Mark in, mark out and export without re-encod
 
 `TypeScript` `Electron` `FFmpeg`
 
-### Orbit
+<a href="https://github.com/PxalFPS/clipo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-dark.svg"><img src="assets/download-light.svg" height="40" alt="Download Clipo"></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg">
-  <img src="assets/orbit-light.svg" width="100%" alt="Pixel drawing of five browser tabs with one lit and four asleep">
-</picture>
-
-A web browser for Windows 11. The window, tabs, toolbar and New Tab page are drawn natively with Direct2D. WebView2 only handles websites, and doesn't start until you visit one. Idle tabs go to sleep unless they're playing sound, downloading or holding something you typed.
-
-`Rust` `Direct2D` `WebView2` `SQLite`
-
-### [SoundShift](https://github.com/PxalFPS/SoundShift)
+## [SoundShift](https://github.com/PxalFPS/SoundShift)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/soundshift-dark.svg">
@@ -45,6 +44,8 @@ A web browser for Windows 11. The window, tabs, toolbar and New Tab page are dra
 A FiveM sound pack manager. Import packs into a library, preview them, and switch with one click. Every install backs up the original files, checks each new one by hash, and rolls back if anything fails, even if the PC shuts down halfway.
 
 `TypeScript` `Electron` `React`
+
+<a href="https://github.com/PxalFPS/SoundShift/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-dark.svg"><img src="assets/download-light.svg" height="40" alt="Download SoundShift"></picture></a>
 
 ## Also built
 

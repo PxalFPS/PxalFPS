@@ -145,3 +145,35 @@ for (const [name, draw] of Object.entries(strips)) {
     save(name, theme, 1200, Math.ceil(ROWS * PITCH) + 16, body); // 16 = space above the text
   }
 }
+
+// ---------- Buttons: 5 x 7 pixel lettering ----------
+const font = {
+  A: '01110 10001 10001 11111 10001 10001 10001', C: '01110 10001 10000 10000 10000 10001 01110',
+  D: '11110 10001 10001 10001 10001 10001 11110', H: '10001 10001 10001 11111 10001 10001 10001',
+  I: '111 010 010 010 010 010 111', K: '10001 10010 10100 11000 10100 10010 10001',
+  L: '10000 10000 10000 10000 10000 10000 11111', N: '10001 11001 10101 10101 10011 10001 10001',
+  O: '01110 10001 10001 10001 10001 10001 01110', T: '11111 00100 00100 00100 00100 00100 00100',
+  W: '10001 10001 10001 10101 10101 11011 10001', 4: '00010 00110 01010 10010 11111 00010 00010',
+  ' ': '00 00 00 00 00 00 00',
+};
+const button = (name, label, solid) => {
+  const px = 2, h = 40, pad = 18;
+  let d = '', x = pad;
+  for (const ch of label) {
+    const rows = font[ch].split(' ');
+    rows.forEach((row, r) => [...row].forEach((on, k) => { if (on === '1') d += rect(x + k * px, 13 + r * px, px, px); }));
+    x += (rows[0].length + 1) * px;
+  }
+  const w = x - px + pad;
+  // A rectangle with one pixel-step cut from each corner.
+  const plate = (i) => `M${i + 4} ${i}H${w - i - 4}v4h4V${h - i - 4}h-4v4H${i + 4}v-4h-4V${i + 4}h4z`;
+  for (const [theme, c] of Object.entries(themes)) {
+    const text = solid ? (theme === 'dark' ? '#15171B' : '#FFFFFF') : c.ink;
+    const body = solid
+      ? `<path fill="${c.accent}" d="${plate(0)}"/>`
+      : `<path fill="${c.dim}" fill-rule="evenodd" d="${plate(0)}${plate(2)}"/>`;
+    save(name, theme, w, h, `${body}<path fill="${text}" d="${d}"/>`);
+  }
+};
+button('download', 'DOWNLOAD', true);
+button('watch', 'WATCH IN 4K', false);
