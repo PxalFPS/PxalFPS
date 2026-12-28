@@ -9,11 +9,11 @@
 
 A clip cutter, a web browser written in Rust, weapon sound tools and PC tuning. Several of them touch game files or Windows settings, so they follow the same rule: back up first, and make it easy to undo.
 
-The source is private for now. I'll link each project here as it opens up.
+Clipo's source is open. The other projects are private for now, and I'll link them here as they open up.
 
 ## Selected work
 
-### Clipo
+### [Clipo](https://github.com/PxalFPS/clipo)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/clipo-dark.svg">
