@@ -5,11 +5,11 @@
   </picture>
 </h1>
 
-**I build Windows apps. The newest is Orbit, a small, dark web browser written in Rust.**
+**I build Windows apps. The newest are Orbit, a small, dark web browser, and Sonify, a Spotify player. Both are written in Rust.**
 
 I also make a clip cutter, FiveM sound tools and PC tuning apps. The ones that change game files or Windows settings back up first and make it easy to undo.
 
-[Orbit](https://github.com/PxalFPS/Orbit), [Clipo](https://github.com/PxalFPS/clipo) and [SoundShift](https://github.com/PxalFPS/SoundShift) are free to download for Windows. The rest are private for now, and I'll link them here as they come out.
+[Orbit](https://github.com/PxalFPS/Orbit), [Clipo](https://github.com/PxalFPS/clipo), [Sonify](https://github.com/PxalFPS/Sonify) and [SoundShift](https://github.com/PxalFPS/SoundShift) are free to download for Windows. The rest are private for now, and I'll link them here as they come out.
 
 ## [Orbit](https://github.com/PxalFPS/Orbit)
 
@@ -33,6 +33,16 @@ A clip cutter for long recordings. Mark in, mark out and export without re-encod
 `TypeScript` `Electron` `FFmpeg`
 
 <a href="https://github.com/PxalFPS/clipo/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-dark.svg"><img src="assets/download-light.svg" height="40" alt="Download Clipo"></picture></a>
+
+## [Sonify](https://github.com/PxalFPS/Sonify)
+
+<a href="https://github.com/PxalFPS/Sonify/releases/download/v0.1.1/Sonify-launch-4K60.mp4"><img src="assets/sonify-launch.webp" width="100%" alt="Sonify's launch video: the logo, the app window, the command palette, colour themes and the mini player"></a>
+
+A desktop player for Spotify, drawn straight by your graphics card. Press `Ctrl+K` to reach any song, playlist or setting, pick from nineteen colour themes, and play on your PC or on another device through Spotify Connect. It needs Spotify Premium. It's built on [Spotifast](https://github.com/crmne/spotifast) by Carmine Paolino, and isn't made or endorsed by Spotify.
+
+`Rust` `egui`
+
+<a href="https://github.com/PxalFPS/Sonify/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-dark.svg"><img src="assets/download-light.svg" height="40" alt="Download Sonify"></picture></a> <a href="https://github.com/PxalFPS/Sonify/releases/download/v0.1.1/Sonify-launch-4K60.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/watch-dark.svg"><img src="assets/watch-light.svg" height="40" alt="Watch the Sonify launch video in 4K, with sound"></picture></a>
 
 ## [SoundShift](https://github.com/PxalFPS/SoundShift)
 
